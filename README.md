@@ -98,7 +98,7 @@ Selected work and experiments based on previous experience with backend logic, w
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=MakotoTY&show_icons=true&theme=tokyonight&hide_border=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=GITHUB_MakotoTY&layout=compact&theme=tokyonight&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=MakotoTY&layout=compact&theme=tokyonight&hide_border=true)
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=MakotoTY&theme=tokyonight&hide_border=true)
 
@@ -114,11 +114,16 @@ I'm open to interesting projects, hackathons, research opportunities, and conver
 
 ---
 
-## 🤝 Connect With Me
+## 🌐 Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Khushnud_Kazakov-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/khushnud-kazakov-41743b291/)
-
----
+<p align="left">
+  <a href="https://www.linkedin.com/in/khushnud-kazakov-41743b291/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+  <a href="https://leetcode.com/u/kazafushinu/">
+    <img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode">
+  </a>
+</p>
 
 <p align="center">
   <i>"First, understand the problem. Then build the solution."</i>
